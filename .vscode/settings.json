@@ -1,0 +1,18 @@
+{   
+    "editor.formatOnSave": false,
+    "editor.defaultFormatter": "ms-dotnettools.csharp",
+    "omnisharp.enableEditorConfigSupport": true,
+    "csharp.format.enable": true,
+
+    "folder-color.pathColors": [
+        {
+            "folderPath": "01.05 Sense\\API\\",
+            "color": "foldercolorizer.color_ff3333"
+        },
+        {
+            "folderPath": "01.05 Sense\\DATABASE\\",
+            "color": "foldercolorizer.color_009933"
+        }
+    ]
+}
+
