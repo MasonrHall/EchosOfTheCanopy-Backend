@@ -67,9 +67,7 @@ namespace API_Management{
         private static void MapMethod(WebApplication app, MethodInfo method, MapEndPointAttribute attr){
             switch (attr.Method){
                 case "GET":
-                    app.MapGet(attr.Path, async (HttpContext context) =>{
-                        var db = context.RequestServices.GetRequiredService<AppDbContext>();
-                        
+                    app.MapGet(attr.Path, async (HttpContext context) =>{                        
                         if (!await Auth_Manager.Handle_Auth(context, attr)) return;
 
                         var parameters = await ResolveParameters(method, context);

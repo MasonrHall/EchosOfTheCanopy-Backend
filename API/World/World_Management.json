@@ -1,0 +1,51 @@
+{
+  "name": "World Management API",
+  "version": "1.0.0",
+  "description": "API for managing worlds and related data.",
+  "basePath": "/World_Management",
+  "requiresAuth": true,
+
+  "endpoints": [
+    {
+      "name": "Root",
+      "path": "/World_Management",
+      "method": "GET",
+      "description": "Returns API guide and available endpoints.",
+      "response": {
+        "message": "string"
+      }
+    },
+    {
+      "name": "Get Worlds",
+      "path": "/World_Management/worlds",
+      "method": "GET",
+      "description": "Returns a list of all worlds.",
+      "response": {
+        "worlds": [
+          {
+            "id": "int",
+            "name": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Get World By ID",
+      "path": "/World_Management/worlds/{id}",
+      "method": "GET",
+      "description": "Returns a single world by ID.",
+      "parameters": [
+        {
+          "name": "id",
+          "type": "int",
+          "required": true,
+          "description": "The ID of the world"
+        }
+      ],
+      "response": {
+        "id": "int",
+        "name": "string"
+      }
+    }
+  ]
+}

@@ -185,3 +185,5 @@ D:\01.05 Sense\obj\Debug\net10.0\refint\Sense.dll
 D:\01.05 Sense\obj\Debug\net10.0\Sense.pdb
 D:\01.05 Sense\obj\Debug\net10.0\Sense.genruntimeconfig.cache
 D:\01.05 Sense\obj\Debug\net10.0\ref\Sense.dll
+D:\01.05 Sense\obj\Debug\net10.0\Sense.sourcelink.json
+D:\01.05 Sense\bin\Debug\net10.0\API\World\World_Management.json

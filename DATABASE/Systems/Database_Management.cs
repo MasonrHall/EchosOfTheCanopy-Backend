@@ -5,7 +5,7 @@ namespace DB_Management{
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
         //has to be better way to make this dynamic?
-        public DbSet<Location_Management.Location> Locations { get; set; } = null!;
+        //public DbSet<Location_Management.Location> Locations { get; set; } = null!;
     }
 
     public class GenericRepository<T> where T : class{
